@@ -244,6 +244,12 @@ window.I18N_EN = {
   'exp.t': 'Engineering experience',
   'exp.s': 'Design and implementation of interactive systems for demanding clients and projects.',
 
+  'e0.where': 'INVER7 Business Group · Colombia',
+  'e0.intro': 'Design, development and production launch of the corporate websites of the INVER7 business group and its game studio Future Seed Games, bilingual (Spanish/English) and responsive.',
+  'e0.b1': '<strong>inver7sas.com:</strong> corporate lobby with two divisions (Technology and Events), an events, catering and logistics portfolio, a projects section and contact split by division.',
+  'e0.b2': '<strong>futureseedgames.inver7sas.com:</strong> studio site with a game catalog, an educational XR and Unity simulation line, and legal pages for the apps published on Google Play.',
+  'e0.b3': '<strong>Static generation:</strong> Python scripts that build the Spanish and English versions from a single source of copy, with no frameworks or browser dependencies.',
+  'e0.b4': '<strong>Deployment and infrastructure:</strong> Cloudflare Pages and Vercel, DNS, redirects, cache with asset versioning and corporate email with Cloudflare Email Routing (SPF, DKIM and DMARC).',
   'e1.when': '2024 — Present',
   'e1.where': 'Remote / Colombia',
   'e1.intro': 'Leading the graphics architecture of the AFORO 3D CAD engine. Responsible for technology selection, GPU pipeline optimization, node API design and the automated testing suite.',
