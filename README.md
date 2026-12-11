@@ -10,31 +10,36 @@ Portafolio web minimalista y de alto rendimiento de **Cristian Villota Vega**, L
    - Software CAD 2D/3D especializado en diseño técnico de recintos de eventos.
    - Renderizado condicional bajo demanda (0W / 0 FPS en reposo).
    - GPU Instancing masivo con soporte de más de 1.000 elementos simultáneos a **145.5 FPS**.
-   - Catálogo paramétrico con 902 objetos y 68 pruebas automatizadas (2.944 aserciones).
+   - Catálogo de 228 objetos (299 tamaños, 410 variantes) sobre 983 artículos de origen y 276 modelos GLB; 68 pruebas automatizadas (2.944 aserciones).
+   - Propuesta lista para vender: PDF de 6 páginas, ficha técnica, cotización con precios del proveedor y Excel. Evoluciona hacia un agente que arma la propuesta desde un cuestionario.
    - Demo en vivo: [https://aforo-web-azure.vercel.app/](https://aforo-web-azure.vercel.app/)
    - Repositorio: [https://github.com/PkDuke/aforo](https://github.com/PkDuke/aforo)
 
-2. **Knowledge Universe — Grafo Mental & Espacio de Trabajo Cósmico Multi-IA**
+2. **Juego de Lanchas — carreras arcade en el agua para Android (prototipo jugable)**
+   - Unity 6.3 LTS URP + C#, agua con olas de Gerstner en HLSL escrito a mano, IA de rivales, turbo, saltos y acrobacias.
+   - 60 FPS medidos en Samsung S23 Ultra y Moto G84; 63 pruebas EditMode.
+
+3. **Knowledge Universe — Grafo Mental & Espacio de Trabajo Cósmico Multi-IA**
    - Canvas 3D a **132 FPS** para orquestación interactiva con ChatGPT, Claude y Gemini.
    - Ingesta semántica profunda de documentos PDF y Word.
    - Demo en vivo: [https://knowledge-universe-mvp.vercel.app/](https://knowledge-universe-mvp.vercel.app/)
    - Repositorio: [https://github.com/PkDuke/Knowledge-Universe-MVP](https://github.com/PkDuke/Knowledge-Universe-MVP)
 
-3. **Pipeline WebGPU & Rendimiento Gráfico Extremo**
+4. **Pipeline WebGPU & Rendimiento Gráfico Extremo**
    - Renderizado por lotes con apenas **2 draw calls** para escenas complejas.
    - Shaders personalizados en GLSL y WGSL.
    - Bucle de renderizado sin recolección de basura (Zero-GC loop).
 
-4. **Juegos Educativos para Niños** (web, Android y Windows)
-   - **Mundo Pequeño** — más de 25 juegos para 2 a 4 años; PWA offline + Capacitor, QA visual con Playwright.
-   - **Lumbrera** — historias bíblicas interactivas para 8 a 12 años; TypeScript, Phaser, ElevenLabs.
+5. **Apps educativas para niños y jóvenes** (web, Android y Windows)
+   - **Future Seed Kids** (antes Mundo Pequeño) — más de 25 juegos para 2 a 4 años con rediseño visual completo: marca bilingüe, 7 personajes, 35 escenarios y 168 ilustraciones nuevas; GSAP, PWA offline + Capacitor, QA visual con Playwright.
+   - **Lumbrera** — historias bíblicas interactivas para 8 a 12 años, **publicada en Google Play**; 12 historias en español e inglés, TypeScript, Phaser, ElevenLabs.
    - **El Gran Reto Bíblico** — concurso de 15 preguntas; React + Capacitor + Electron.
      Demo web jugable en [`demos/gran-reto/`](demos/gran-reto/) (build de Vite).
+   - **Cíclope · Los Visionautas** — laboratorios de ciencias con IA para grados 6 a 8; React 19 + Capacitor + Supabase (MVP).
 
-5. **Datos & Territorio**
+6. **Datos & Territorio**
    - **ATLAS Arauca** — observatorio agrícola territorial sobre DANE MGN 2025 (en construcción).
    - **Análisis y Gestión de Datos** — KoBo Toolbox, PRIMES, Power BI y automatización de reportes.
-   - **Cíclope** — aprendizaje personalizado con IA para K-12 (MVP).
 
 ---
 

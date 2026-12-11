@@ -103,7 +103,7 @@
       <dl class="metrics">
         <div><dt data-i18n="m1.l">Rendimiento 3D CAD</dt><dd>145.5 <small>FPS</small></dd><p data-i18n="m1.s">+1.000 objetos simultáneos</p></div>
         <div><dt data-i18n="m2.l">Modo reposo inteligente</dt><dd>0 <small>W</small> / 0 <small>FPS</small></dd><p data-i18n="m2.s">0% uso de GPU en idle</p></div>
-        <div><dt data-i18n="m3.l">Componentes paramétricos</dt><dd>902</dd><p data-i18n="m3.s">Catálogo espacial auditado</p></div>
+        <div><dt data-i18n="m3.l">Componentes paramétricos</dt><dd>983</dd><p data-i18n="m3.s">Catálogo espacial auditado</p></div>
         <div><dt data-i18n="m4.l">Tests automatizados</dt><dd>68 <small>tests</small></dd><p data-i18n="m4.s">2.944 aserciones matemáticas verificadas en CI</p></div>
       </dl>
     </section>
@@ -128,27 +128,53 @@
         <header class="work-head">
           <p class="eyebrow"><span data-i18n="p1.cat">CAD 3D y simulación espacial</span><span class="role" data-i18n="role.lead">Lead: Cristian Villota</span></p>
           <h3>AFORO <span data-i18n="p1.sub">Simulador y CAD 3D de eventos en tiempo real</span></h3>
-          <span class="chip chip-wip" data-i18n="p1.chip">En construcción · Alpha</span>
+          <span class="chip chip-wip" data-i18n="p1.chip">Beta · Desarrollo activo</span>
         </header>
         <div class="gallery" data-gallery>
-          <button type="button" class="shot shot-main"><img src="assets/img/01-aforo-banner-principal.webp" width="1376" height="768" alt="AFORO — planificación espacial 3D de precisión para eventos" data-i18n-attr="alt:p1.a1" loading="lazy" decoding="async" /></button>
-          <button type="button" class="shot"><img src="assets/img/aforo-cad-full-venue-ui.webp" width="1024" height="469" alt="AFORO — editor CAD 3D, vista general" data-i18n-attr="alt:p1.a2" loading="lazy" decoding="async" /></button>
-          <button type="button" class="shot"><img src="assets/img/aforo-cad-closeup-stage.webp" width="1024" height="653" alt="AFORO — montaje de escenario y mesas de banquete" data-i18n-attr="alt:p1.a3" loading="lazy" decoding="async" /></button>
+          <button type="button" class="shot shot-main"><img src="assets/img/aforo-salon-banquete.webp" width="1052" height="592" alt="AFORO — salón de banquete con 25 mesas redondas y mesa puesta en 3D" data-i18n-attr="alt:p1.a1" loading="lazy" decoding="async" /></button>
+          <button type="button" class="shot"><img src="assets/img/aforo-iglesia.webp" width="1052" height="592" alt="AFORO — ceremonia en iglesia: 64 bancas y alfombra generadas automáticamente" data-i18n-attr="alt:p1.a2" loading="lazy" decoding="async" /></button>
+          <button type="button" class="shot"><img src="assets/img/aforo-playa.webp" width="1052" height="592" alt="AFORO — recinto de playa al mediodía con área decorada" data-i18n-attr="alt:p1.a3" loading="lazy" decoding="async" /></button>
         </div>
         <div class="work-body">
           <div class="work-summary">
-            <p data-i18n="p1.desc"><strong>Proyecto en desarrollo activo.</strong> Plataforma interactiva para la estructuración y cálculo de aforo en recintos feriales. Permite manipular geometrías procedurales e instanciadas con dotación de sillas automáticas y validación perimetral instantánea.</p>
-            <ul class="tags"><li>Three.js 0.174</li><li>WebGPU / R3F</li><li>React 19</li><li>Next.js 15</li><li>Bun &amp; Turbo</li><li>Zustand</li></ul>
+            <p data-i18n="p1.desc"><strong>Proyecto en desarrollo activo.</strong> Editor 2D/3D en el navegador para diseñar montajes de eventos (bodas, quinceaños, corporativos) a escala real y entregar la propuesta completa: plano, ficha técnica y cotización con los precios del proveedor. Desde octubre de 2026 evoluciona hacia un agente que arma la propuesta a partir de un cuestionario y usa el motor de AFORO para que la escala y las cantidades sean reales.</p>
+            <ul class="tags"><li>Three.js 0.174</li><li>WebGPU / R3F</li><li>React 19</li><li>Next.js 15</li><li>Pascal Editor</li><li>Bun &amp; Turbo</li><li>Zustand</li></ul>
             <div class="actions">
-              <a href="https://aforo-web-azure.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><span data-i18n="btn.demo">Ver demo en vivo</span> <span aria-hidden="true">↗</span></a>
               <a href="https://github.com/PkDuke/aforo" target="_blank" rel="noopener noreferrer" class="btn">GitHub <span aria-hidden="true">↗</span></a>
             </div>
           </div>
           <dl class="specs">
             <div><dt data-i18n="p1.s1t">145.5 FPS sostenidos</dt><dd data-i18n="p1.s1d">Manejo fluido de más de 1.000 objetos simultáneos mediante <code>InstancedMesh</code> multimaterial.</dd></div>
             <div><dt>Green Computing</dt><dd data-i18n="p1.s2d">Arquitectura de render bajo demanda con 0 FPS y 0 watts en GPU en reposo.</dd></div>
-            <div><dt data-i18n="p1.s3t">Catálogo canónico</dt><dd data-i18n="p1.s3d">902 artículos normalizados y 241 modelos GLB validados con SHA-256.</dd></div>
-            <div><dt data-i18n="p1.s4t">Ingeniería rigurosa</dt><dd data-i18n="p1.s4d">68 tests automatizados y 2.944 aserciones matemáticas.</dd></div>
+            <div><dt data-i18n="p1.s3t">Catálogo de eventos</dt><dd data-i18n="p1.s3d">228 objetos con 299 tamaños y 410 variantes (mesas, sillas, mantelería, truss, carpas, luminarias), sobre 983 artículos de origen y 276 modelos GLB validados con SHA-256.</dd></div>
+            <div><dt data-i18n="p1.s4t">Propuesta lista para vender</dt><dd data-i18n="p1.s4d">PDF de 6 páginas (planta a escala, vistas 3D, ficha y cotización con IVA), Excel, captura 4K y recorrido a pie. Ayudas de diseño, nunca certificación normativa.</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- JUEGO DE LANCHAS -->
+      <article class="work">
+        <header class="work-head">
+          <p class="eyebrow"><span data-i18n="p8.cat">Videojuego 3D móvil · Unity 6 URP</span><span class="role" data-i18n="role.lead">Lead: Cristian Villota</span></p>
+          <h3>Juego de Lanchas <span data-i18n="p8.sub">Carreras arcade en el agua para Android</span></h3>
+          <span class="chip chip-wip" data-i18n="p8.chip">Prototipo jugable · Vertical slice en curso</span>
+        </header>
+        <div class="gallery" data-gallery>
+          <button type="button" class="shot shot-main"><img src="assets/img/lanchas-carrera.webp" width="1280" height="597" alt="Juego de Lanchas — carrera contra 3 rivales medida a 60 FPS en un Samsung S23" data-i18n-attr="alt:p8.a1" loading="lazy" decoding="async" /></button>
+          <button type="button" class="shot"><img src="assets/img/lanchas-turbo.webp" width="1280" height="597" alt="Juego de Lanchas — turbo con estela, espuma y controles táctiles" data-i18n-attr="alt:p8.a2" loading="lazy" decoding="async" /></button>
+          <button type="button" class="shot"><img src="assets/img/lanchas-valle.webp" width="1280" height="720" alt="Juego de Lanchas — rampa de impulso y terreno del valle" data-i18n-attr="alt:p8.a3" loading="lazy" decoding="async" /></button>
+        </div>
+        <div class="work-body">
+          <div class="work-summary">
+            <p data-i18n="p8.desc">Juego original de carreras de lanchas arcade para Android, con agua simulada por olas de Gerstner, turbo, saltos, acrobacias y rivales con IA, optimizado para correr a 60 FPS en un teléfono de gama media. El prototipo viable está cerrado y probado con jugadores nuevos; ahora construyo el vertical slice con arte final.</p>
+            <ul class="tags"><li>Unity 6.3 LTS</li><li>C#</li><li>URP</li><li data-i18n="p8.tag4">Shaders HLSL</li><li>Input System</li><li>Unity Test Framework</li><li>Git LFS</li></ul>
+          </div>
+          <dl class="specs">
+            <div><dt data-i18n="p8.s1t">Agua escrita a mano en HLSL</dt><dd data-i18n="p8.s1d">Olas de Gerstner calculadas igual en la GPU y en C# para la flotación, con una prueba que vigila que coincidan; espuma en crestas y orillas, estela en V y rocío de proa.</dd></div>
+            <div><dt data-i18n="p8.s2t">60 FPS en gama media</dt><dd data-i18n="p8.s2d">Medido en un Samsung S23 Ultra y un Moto G84: 60 FPS estables (mínimo 57 a 59) y menos de 100 MB de memoria en carrera, con una APK de 65 MB.</dd></div>
+            <div><dt data-i18n="p8.s3t">Carrera completa</dt><dd data-i18n="p8.s3d">Pista de 1,28 km armada desde un trazado de datos, 3 vueltas, 3 rivales con IA y dificultad Fácil, Normal o Difícil, rampas, súper salto, atajos y salida turbo.</dd></div>
+            <div><dt data-i18n="p8.s4t">Controles táctiles para el pulgar</dt><dd data-i18n="p8.s4d">Palanca flotante, acelerar y frenar en un solo grupo, turbo y salto, candados AUTO y 1 TOQUE; en el aire, la palanca hace tirabuzones y vueltas de campana.</dd></div>
+            <div><dt data-i18n="p8.s5t">Calidad medible</dt><dd data-i18n="p8.s5d">63 pruebas automáticas en EditMode, carreras de IA en Play Mode sin atascos y assets de terceros solo CC0 o CC BY, registrados en créditos.</dd></div>
           </dl>
         </div>
       </article>
@@ -227,7 +253,6 @@
             <p data-i18n="p4.desc">Motor de renderizado y empaquetado por lotes para el navegador, optimizado para escenas masivas ultra densas con cero recolección de basura.</p>
             <ul class="tags"><li>WebGPU</li><li>WGSL</li><li>GLSL Shaders</li><li>InstancedMesh</li><li>Zero-Alloc</li><li>Memory Profiling</li></ul>
             <div class="actions">
-              <a href="https://aforo-web-azure.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><span data-i18n="p4.btn">Ver implementación en AFORO</span> <span aria-hidden="true">↗</span></a>
               <a href="https://github.com/PkDuke/aforo" target="_blank" rel="noopener noreferrer" class="btn">GitHub <span aria-hidden="true">↗</span></a>
             </div>
           </div>
@@ -245,33 +270,33 @@
     <section class="wrap section" id="apps">
       <header class="section-head">
         <p class="eyebrow" data-i18n="apps.tag">Apps educativas · Web, Android y Windows</p>
-        <h2 data-i18n="apps.t">Juegos educativos para niños</h2>
-        <p data-i18n="apps.s">Tres aplicaciones diseñadas y desarrolladas de principio a fin: idea, experiencia por edad, contenido, programación, pruebas y empaquetado nativo. Funcionan sin internet y no recogen datos de los niños.</p>
+        <h2 data-i18n="apps.t">Apps educativas para niños y jóvenes</h2>
+        <p data-i18n="apps.s">Cuatro aplicaciones diseñadas y desarrolladas de principio a fin: idea, experiencia por edad, contenido, programación, pruebas y empaquetado nativo. Funcionan sin internet y cuidan los datos de los niños.</p>
       </header>
 
-      <!-- MUNDO PEQUEÑO -->
+      <!-- FUTURE SEED KIDS (antes Mundo Pequeño) -->
       <article class="work">
         <header class="work-head">
           <p class="eyebrow"><span data-i18n="p5.cat">Juegos educativos · 2 a 4 años</span><span class="role" data-i18n="role.prod">Producto y desarrollo: Cristian Villota</span></p>
-          <h3>Mundo Pequeño <span data-i18n="p5.sub">Juegos para los más pequeños</span></h3>
-          <span class="chip chip-wip" data-i18n="p5.chip">Funcional · Preparando Google Play</span>
+          <h3>Future Seed Kids <span data-i18n="p5.sub">Antes «Mundo Pequeño» · rediseño visual completo</span></h3>
+          <span class="chip chip-wip" data-i18n="p5.chip">v1.6 · Preparando Google Play</span>
         </header>
         <div class="gallery" data-gallery>
-          <button type="button" class="shot shot-main"><img src="assets/img/apps-mundo-pequeno-juegos.webp" width="1280" height="720" alt="Mundo Pequeño — menú de juegos con el juego del día y la categoría Lógica" data-i18n-attr="alt:p5.a1" loading="lazy" decoding="async" /></button>
-          <button type="button" class="shot"><img src="assets/img/apps-mundo-pequeno-inicio.webp" width="1280" height="720" alt="Mundo Pequeño — pantalla de inicio" data-i18n-attr="alt:p5.a2" loading="lazy" decoding="async" /></button>
-          <button type="button" class="shot"><img src="assets/img/apps-mundo-pequeno-sombras.webp" width="1280" height="720" alt="Mundo Pequeño — juego ¿De quién es esta sombra?" data-i18n-attr="alt:p5.a3" loading="lazy" decoding="async" /></button>
+          <button type="button" class="shot shot-main"><img src="assets/img/fsk-portada.webp" width="1280" height="720" alt="Future Seed Kids — portada con Semi y el elenco de personajes" data-i18n-attr="alt:p5.a1" loading="lazy" decoding="async" /></button>
+          <button type="button" class="shot"><img src="assets/img/fsk-inicio.webp" width="1280" height="720" alt="Future Seed Kids — inicio con la aventura del día y los juegos de lógica" data-i18n-attr="alt:p5.a2" loading="lazy" decoding="async" /></button>
+          <button type="button" class="shot"><img src="assets/img/fsk-emociones.webp" width="1280" height="720" alt="Future Seed Kids — juego de emociones: ¿qué gatito está enamorado?" data-i18n-attr="alt:p5.a3" loading="lazy" decoding="async" /></button>
         </div>
         <div class="work-body">
           <div class="work-summary">
-            <p data-i18n="p5.desc">Más de 25 actividades de lógica, números, letras, música, emociones, pintura y vestir personajes, con una voz que guía cada paso. Sin anuncios, sin compras y sin internet.</p>
-            <ul class="tags"><li>JavaScript + Canvas</li><li>PWA Offline</li><li>Capacitor 8</li><li>Web Speech API</li><li>GitHub Actions</li><li>Playwright</li></ul>
+            <p data-i18n="p5.desc">Rediseño completo del juego que antes se llamaba Mundo Pequeño: nueva marca bilingüe («Aprende y juega» / «Learn &amp; Fun»), un elenco propio de personajes (Semi, Coco, Max, Lila, Tomás, Mía y la Abuela) que acompaña cada juego, escenarios ilustrados por actividad y animaciones con GSAP. La misma jugabilidad de más de 25 actividades, ahora con una línea gráfica unificada. Sin anuncios, sin compras forzadas y sin internet.</p>
+            <ul class="tags"><li>JavaScript + Canvas</li><li>GSAP 3</li><li>Howler.js</li><li>PWA Offline</li><li>Capacitor 8</li><li>Playwright</li><li>GitHub Actions</li></ul>
           </div>
           <dl class="specs">
-            <div><dt data-i18n="p5.s1t">12 juegos de lógica + números, letras y música</dt><dd data-i18n="p5.s1d">Trazado con el dedo, vocales, xilófono de 8 notas y memoria musical con sonidos reales de animales.</dd></div>
-            <div><dt data-i18n="p5.s2t">Estudio de pintura y vestir</dt><dd data-i18n="p5.s2d">33 dibujos originales, 7 herramientas, 16 colores y creador de personajes con 9 categorías.</dd></div>
-            <div><dt data-i18n="p5.s3t">Dificultad adaptativa</dt><dd data-i18n="p5.s3d">Sube sola cada 3 partidas; al acertar, melodía y estrellas; al fallar, ánimo y sin castigo.</dd></div>
+            <div><dt data-i18n="p5.s1t">Nueva identidad visual</dt><dd data-i18n="p5.s1d">Caricatura 2D con contorno grueso, sombreado suave y ojos grandes: logo ES/EN, 7 personajes con 6 poses cada uno, 35 fondos de escena e íconos propios para cada juego.</dd></div>
+            <div><dt data-i18n="p5.s2t">168 ilustraciones redibujadas</dt><dd data-i18n="p5.s2d">125 objetos y animales, 37 dibujos para colorear y 6 caras para el juego de los dientes, con los mismos nombres de archivo para no tocar la lógica de los juegos.</dd></div>
+            <div><dt data-i18n="p5.s3t">Pipeline de arte por lotes</dt><dd data-i18n="p5.s3d">Scripts que generan con la API de imágenes, recortan, optimizan a WebP, arman hojas de revisión con cada objeto y su silueta, y actualizan la lista offline.</dd></div>
             <div><dt data-i18n="p5.s4t">QA visual automatizado</dt><dd data-i18n="p5.s4d">Playwright recorre 4 tamaños de pantalla (232 capturas) y detecta textos cortados, botones encimados o tapados por la barra de Android.</dd></div>
-            <div><dt>CI/CD</dt><dd data-i18n="p5.s5d">GitHub Actions compila el APK firmado en cada cambio; la app detecta versiones nuevas.</dd></div>
+            <div><dt data-i18n="p5.s5t">Lista para Google Play</dt><dd data-i18n="p5.s5d">Sin anuncios, sin analíticas y sin cuentas; GitHub Actions compila el APK en cada cambio y un workflow aparte firma el AAB para la tienda.</dd></div>
           </dl>
         </div>
       </article>
@@ -281,24 +306,27 @@
         <header class="work-head">
           <p class="eyebrow"><span data-i18n="p6.cat">Historias interactivas · 8 a 12 años</span><span class="role" data-i18n="role.prod">Producto y desarrollo: Cristian Villota</span></p>
           <h3>Lumbrera <span data-i18n="p6.sub">Historias de la Biblia para explorar</span></h3>
-          <span class="chip chip-test" data-i18n="p6.chip">En prueba con familias</span>
+          <span class="chip chip-ok" data-i18n="p6.chip">Publicada en Google Play</span>
         </header>
         <div class="gallery" data-gallery>
-          <button type="button" class="shot shot-main"><img src="assets/img/apps-lumbrera-escena.webp" width="1280" height="720" alt="Lumbrera — escena narrada de La creación con texto resaltado" data-i18n-attr="alt:p6.a1" loading="lazy" decoding="async" /></button>
-          <button type="button" class="shot"><img src="assets/img/apps-lumbrera-inicio.webp" width="1280" height="720" alt="Lumbrera — pantalla de inicio" data-i18n-attr="alt:p6.a2" loading="lazy" decoding="async" /></button>
+          <button type="button" class="shot shot-main"><img src="assets/img/lumbrera-play.webp" width="1280" height="720" alt="Lumbrera — gráfico de Google Play con Noé y el arca" data-i18n-attr="alt:p6.a2" loading="lazy" decoding="async" /></button>
+          <button type="button" class="shot"><img src="assets/img/apps-lumbrera-escena.webp" width="1280" height="720" alt="Lumbrera — escena narrada de La creación con texto resaltado" data-i18n-attr="alt:p6.a1" loading="lazy" decoding="async" /></button>
           <button type="button" class="shot"><img src="assets/img/apps-lumbrera-caminos.webp" width="1280" height="720" alt="Lumbrera — mapa de caminos del Antiguo y Nuevo Testamento" data-i18n-attr="alt:p6.a3" loading="lazy" decoding="async" /></button>
         </div>
         <div class="work-body">
           <div class="work-summary">
-            <p data-i18n="p6.desc">Cada historia combina ilustraciones tipo cómic, narración con voz, escenas vivas, un minijuego, un reto de preguntas, insignias y una guía para conversar en familia.</p>
+            <p data-i18n="p6.desc">Historias de la Biblia para niños de 8 a 12 años, ya publicada en Google Play. Cada historia combina ilustraciones tipo cómic, narración con voz, escenas vivas, un minijuego, un reto de preguntas, insignias y una guía para conversar en familia. En español e inglés, gratis y sin anuncios.</p>
             <ul class="tags"><li>TypeScript + Vite</li><li>Phaser 3</li><li>Capacitor 8</li><li>ElevenLabs</li><li>Playwright</li><li>GitHub Actions</li></ul>
+            <div class="actions">
+              <a href="https://play.google.com/store/apps/details?id=com.inver7.lumbrera" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><span data-i18n="p6.btn">Ver en Google Play</span> <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
           <dl class="specs">
-            <div><dt data-i18n="p6.s1t">Contenido</dt><dd data-i18n="p6.s1d">7 historias completas, más de 20 escenas vivas y 7 minijuegos en Phaser; 9 caminos del Antiguo y Nuevo Testamento planificados.</dd></div>
-            <div><dt data-i18n="p6.s2t">Narración con ElevenLabs</dt><dd data-i18n="p6.s2d">Voz generada por script que solo regenera las frases que cambiaron; modos Escuchar y Leer con resaltado.</dd></div>
+            <div><dt data-i18n="p6.s1t">Contenido</dt><dd data-i18n="p6.s1d">12 historias completas (Génesis y el nacimiento de Jesús) con escenas vivas y minijuegos en Phaser, más lecciones de escuela dominical y manualidades descargables desde la app.</dd></div>
+            <div><dt data-i18n="p6.s2t">Narración con ElevenLabs</dt><dd data-i18n="p6.s2d">Voz narrada en español e inglés, generada por script que solo regenera las frases que cambiaron; modos Escuchar y Leer con resaltado.</dd></div>
             <div><dt data-i18n="p6.s3t">Dirección de arte con IA</dt><dd data-i18n="p6.s3d">Biblia de arte propia con paleta por camino, fichas de personajes y lista de revisión por imagen.</dd></div>
             <div><dt data-i18n="p6.s4t">Calidad editorial automatizada</dt><dd data-i18n="p6.s4d">Glosario de pronunciación, verificación de versículos y bloqueo de voces si hay errores; revisor de pantallas con 375 capturas.</dd></div>
-            <div><dt data-i18n="p6.s5t">Política de Familias de Google Play</dt><dd data-i18n="p6.s5d">Sin datos personales, sin anuncios y enlaces externos detrás de una puerta para adultos.</dd></div>
+            <div><dt data-i18n="p6.s5t">Publicada bajo la Política de Familias</dt><dd data-i18n="p6.s5d">Sin datos personales, sin anuncios y enlaces externos detrás de una puerta para adultos.</dd></div>
           </dl>
         </div>
       </article>
@@ -329,6 +357,33 @@
             <div><dt data-i18n="p7.s3t">4 comodines</dt><dd data-i18n="p7.s3d">50:50, el público (que puede equivocarse en las difíciles), pista bíblica y cambiar pregunta.</dd></div>
             <div><dt data-i18n="p7.s4t">Multiplataforma</dt><dd data-i18n="p7.s4d">APK con Capacitor e instalador de Windows con Electron (NSIS), ambos publicados por GitHub Actions.</dd></div>
             <div><dt data-i18n="p7.s5t">Audio original</dt><dd data-i18n="p7.s5d">Sonidos generados en tiempo real con Web Audio API, sin derechos de terceros.</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- CÍCLOPE -->
+      <article class="work">
+        <header class="work-head">
+          <p class="eyebrow"><span data-i18n="p9.cat">EdTech con IA · Grados 6 a 8</span><span class="role" data-i18n="role.prod">Producto y desarrollo: Cristian Villota</span></p>
+          <h3>Cíclope <span data-i18n="p9.sub">Los Visionautas: laboratorios para aprender ciencias</span></h3>
+          <span class="chip chip-test" data-i18n="p9.chip">MVP · En desarrollo</span>
+        </header>
+        <div class="gallery" data-gallery>
+          <button type="button" class="shot shot-main"><img src="assets/img/ciclope-visionautas.webp" width="1280" height="853" alt="Cíclope — portada de Los Visionautas: la curiosidad es tu superpoder" data-i18n-attr="alt:p9.a1" loading="lazy" decoding="async" /></button>
+          <button type="button" class="shot"><img src="assets/img/ciclope-mercado.webp" width="1280" height="853" alt="Cíclope — laboratorio Fracciones en el mercado" data-i18n-attr="alt:p9.a2" loading="lazy" decoding="async" /></button>
+          <button type="button" class="shot"><img src="assets/img/ciclope-llano.webp" width="1280" height="853" alt="Cíclope — laboratorio Cadena alimenticia del llano" data-i18n-attr="alt:p9.a3" loading="lazy" decoding="async" /></button>
+        </div>
+        <div class="work-body">
+          <div class="work-summary">
+            <p data-i18n="p9.desc">Plataforma de aprendizaje para estudiantes de grados 6 a 8 en Colombia. Diez héroes, los Visionautas, guían diez mundos (matemáticas, física, química, biología y más) con laboratorios interactivos ambientados en lugares reconocibles: el mercado, el llano, el taller. Web y Android desde una sola base, con un Principio Rector que pone el bienestar del estudiante por encima de cualquier métrica.</p>
+            <ul class="tags"><li>React 19 + TypeScript</li><li>Vite</li><li>Capacitor 8</li><li>Supabase</li><li data-i18n="p9.tag5">IA generativa</li><li>GitHub Actions</li></ul>
+          </div>
+          <dl class="specs">
+            <div><dt data-i18n="p9.s1t">4 laboratorios jugables</dt><dd data-i18n="p9.s1d">Fracciones en el mercado con balanza y frutas, movimiento en la rampa, reacciones de color con repollo morado y la cadena alimenticia del llano; 12 laboratorios planificados.</dd></div>
+            <div><dt data-i18n="p9.s2t">Motivación sin manipulación</dt><dd data-i18n="p9.s2d">Racha «visor encendido», nivel, XP, protector de racha y ranking por colegio, municipio, departamento y país.</dd></div>
+            <div><dt data-i18n="p9.s3t">Privacidad por diseño</dt><dd data-i18n="p9.s3d">Ingreso con código de clase y PIN, o modo explorar; apodo y avatar de héroe en lugar del nombre real, y ningún dato personal guardado en el dispositivo.</dd></div>
+            <div><dt data-i18n="p9.s4t">Dirección de arte</dt><dd data-i18n="p9.s4d">Marca, 10 héroes con su color por mundo, portadas y escenas generadas con IA a partir de una guía de marca propia; funciona sin internet con fuentes empaquetadas.</dd></div>
+            <div><dt data-i18n="p9.s5t">Pruebas de punta a punta</dt><dd data-i18n="p9.s5d">Pruebas unitarias de racha, nivel, apodos y lógica de cada laboratorio, más un recorrido completo en navegador en móvil, escritorio y horizontal; APK de prueba en cada PR.</dd></div>
           </dl>
         </div>
       </article>
@@ -369,17 +424,6 @@
           </ul>
           <ul class="tags"><li>Power BI</li><li>KoBo Toolbox</li><li data-i18n="d2.t3">Excel avanzado</li></ul>
         </article>
-
-        <article class="card">
-          <span class="chip chip-test" data-i18n="d3.chip">MVP · Validación</span>
-          <h3>Cíclope <span data-i18n="d3.sub">Aprendizaje personalizado con IA</span></h3>
-          <p data-i18n="d3.desc">Plataforma EdTech de aprendizaje adaptativo con IA para estudiantes K-12 en Latinoamérica, validada primero en matemáticas de grados 6 a 8.</p>
-          <ul class="points">
-            <li data-i18n="d3.b1"><strong>MVP «Wizard of Oz» sobre WhatsApp:</strong> validación con usuarios reales antes de construir la plataforma.</li>
-            <li data-i18n="d3.b2"><strong>Ética por diseño:</strong> sin detección biométrica, sin etiquetado de estudiantes y con minimización de datos.</li>
-          </ul>
-          <ul class="tags"><li>EdTech</li><li data-i18n="d3.t2">IA generativa</li><li data-i18n="d3.t3">Validación Lean</li></ul>
-        </article>
       </div>
     </section>
 
@@ -400,7 +444,7 @@
             <ul class="points">
               <li data-i18n="e1.b1">Arquitectura de software CAD 2D/3D sobre Three.js y WebGPU, sosteniendo 145.5 FPS estables con más de 1.000 piezas en escena.</li>
               <li data-i18n="e1.b2">Implementación de renderizado bajo demanda (0 FPS en reposo), protegiendo la duración de batería en portátiles y reduciendo el consumo energético a 0 W en reposo.</li>
-              <li data-i18n="e1.b3">Diseño de catálogo paramétrico con 902 componentes estandarizados y sistema de reglas espaciales deterministas.</li>
+              <li data-i18n="e1.b3">Diseño de catálogo paramétrico con 983 componentes estandarizados y sistema de reglas espaciales deterministas.</li>
               <li data-i18n="e1.b4">Integración en CI/CD de 68 pruebas automatizadas y 2.944 aserciones matemáticas validadas con Node.js y Bun.</li>
             </ul>
           </div>
